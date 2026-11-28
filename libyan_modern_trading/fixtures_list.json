@@ -44,7 +44,8 @@
   "lmt-bank-match",
   "lmt-customer-class",
   "lmt-commission-bonus-admin",
-  "lmt-supervisor-pct-admin"
+  "lmt-supervisor-pct-admin",
+  "lmt-cashbox-admin"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -410,7 +411,8 @@
   "lmt_rnf_save_v1",
   "lmt_cbonus_api_v1",
   "lmt_supperc_setup_v1",
-  "lmt_salesreport1_get_data_v1"
+  "lmt_salesreport1_get_data_v1",
+  "lmt_mdebt_cashbox_v2"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
