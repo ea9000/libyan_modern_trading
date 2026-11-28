@@ -45,7 +45,8 @@
   "lmt-customer-class",
   "lmt-commission-bonus-admin",
   "lmt-supervisor-pct-admin",
-  "lmt-cashbox-admin"
+  "lmt-cashbox-admin",
+  "lmt-supervisor-draw-approver"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -412,7 +413,8 @@
   "lmt_cbonus_api_v1",
   "lmt_supperc_setup_v1",
   "lmt_salesreport1_get_data_v1",
-  "lmt_mdebt_cashbox_v2"
+  "lmt_mdebt_cashbox_v2",
+  "lmt_supdraw_api_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -668,6 +670,8 @@
   "تصحيح-أرقام-الواصلات",
   "النسبة-الإضافية-للمندوبين",
   "مساعدة-—-النسبة-الإضافية-للمندوبين",
-  "مساعدة-—-نسب-المشرفين-والإدارة"
+  "مساعدة-—-نسب-المشرفين-والإدارة",
+  "سحب-عمولة-المشرف",
+  "مساعدة-—-سحب-عمولة-المشرف"
  ]
 }
