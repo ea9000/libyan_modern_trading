@@ -500,7 +500,9 @@
   "lmt_debt_nodelete_v1",
   "lmt_debt_hikma_guard_v1",
   "01_Create Delivery note_v2",
-  "lmt_debt_commission_bonus_v1"
+  "lmt_debt_commission_bonus_v1",
+  "01_Create Delivery note_v3",
+  "check_item_quantity_1_v2"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
