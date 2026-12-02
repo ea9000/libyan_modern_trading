@@ -414,7 +414,8 @@
   "lmt_supperc_setup_v1",
   "lmt_salesreport1_get_data_v1",
   "lmt_mdebt_cashbox_v2",
-  "lmt_supdraw_api_v1"
+  "lmt_supdraw_api_v1",
+  "lmt_split_so_approve_validate_qty_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
