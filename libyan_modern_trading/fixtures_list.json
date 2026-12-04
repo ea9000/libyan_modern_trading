@@ -46,7 +46,8 @@
   "lmt-commission-bonus-admin",
   "lmt-supervisor-pct-admin",
   "lmt-cashbox-admin",
-  "lmt-supervisor-draw-approver"
+  "lmt-supervisor-draw-approver",
+  "LMT Scan Agent"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
