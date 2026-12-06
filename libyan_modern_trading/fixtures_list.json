@@ -417,7 +417,8 @@
   "lmt_mdebt_cashbox_v2",
   "lmt_supdraw_api_v1",
   "lmt_split_so_approve_validate_qty_v1",
-  "lmt_scan_api_v1"
+  "lmt_scan_api_v1",
+  "lmt_split_sales_valid_stock_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -680,6 +681,7 @@
   "مساعدة-—-سحب-عمولة-المشرف",
   "مساعدة-—-فلترة-الزبائن-حسب-البيع-والتحصيل",
   "المسح-الضوئي",
-  "مساعدة-—-المسح-الضوئي"
+  "مساعدة-—-المسح-الضوئي",
+  "مساعدة-—-طلب-مبيعات-جديد"
  ]
 }
