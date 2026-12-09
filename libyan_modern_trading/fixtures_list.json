@@ -418,7 +418,8 @@
   "lmt_supdraw_api_v1",
   "lmt_split_so_approve_validate_qty_v1",
   "lmt_scan_api_v1",
-  "lmt_split_sales_valid_stock_v1"
+  "lmt_split_sales_valid_stock_v1",
+  "lmt_createbatch_api_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -682,6 +683,7 @@
   "مساعدة-—-فلترة-الزبائن-حسب-البيع-والتحصيل",
   "المسح-الضوئي",
   "مساعدة-—-المسح-الضوئي",
-  "مساعدة-—-طلب-مبيعات-جديد"
+  "مساعدة-—-طلب-مبيعات-جديد",
+  "[audit]-create-batch"
  ]
 }
