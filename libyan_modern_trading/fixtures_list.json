@@ -47,7 +47,8 @@
   "lmt-supervisor-pct-admin",
   "lmt-cashbox-admin",
   "lmt-supervisor-draw-approver",
-  "LMT Scan Agent"
+  "LMT Scan Agent",
+  "lmt-purchase-price"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
