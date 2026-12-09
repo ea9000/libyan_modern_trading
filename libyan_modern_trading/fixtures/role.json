@@ -152,8 +152,20 @@
   "doctype": "Role",
   "home_page": null,
   "is_custom": 0,
-  "lmt_pages": [],
-  "modified": "2026-04-09 18:10:51.396390",
+  "lmt_pages": [
+   {
+    "auto": 1,
+    "last_scan": "2026-12-09 13:40:45.771257",
+    "page_route": "split_so_approve",
+    "parent": "lmt_supervisor_sales_approval",
+    "parentfield": "lmt_pages",
+    "parenttype": "Role",
+    "ptype": "",
+    "reason": "feature",
+    "source": "lmt_soapprove_reject_v1"
+   }
+  ],
+  "modified": "2026-12-09 13:40:46.211633",
   "name": "lmt_supervisor_sales_approval",
   "restrict_to_domain": null,
   "role_name": "lmt_supervisor_sales_approval",
@@ -166,8 +178,20 @@
   "doctype": "Role",
   "home_page": null,
   "is_custom": 0,
-  "lmt_pages": [],
-  "modified": "2026-04-09 18:10:34.905413",
+  "lmt_pages": [
+   {
+    "auto": 1,
+    "last_scan": "2026-12-09 13:40:45.771257",
+    "page_route": "split_so_approve",
+    "parent": "lmt_admin_sales_approval",
+    "parentfield": "lmt_pages",
+    "parenttype": "Role",
+    "ptype": "",
+    "reason": "feature",
+    "source": "lmt_soapprove_reject_v1"
+   }
+  ],
+  "modified": "2026-12-09 13:40:46.252786",
   "name": "lmt_admin_sales_approval",
   "restrict_to_domain": null,
   "role_name": "lmt_admin_sales_approval",
