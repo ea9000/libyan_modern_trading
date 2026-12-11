@@ -891,5 +891,19 @@
   "restrict_to_domain": null,
   "role_name": "lmt-purchase-price",
   "two_factor_auth": 0
+ },
+ {
+  "desk_access": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "lmt_pages": [],
+  "modified": "2026-12-12 00:31:12.761370",
+  "name": "lmt-bank-po-match",
+  "restrict_to_domain": null,
+  "role_name": "lmt-bank-po-match",
+  "two_factor_auth": 0
  }
 ]

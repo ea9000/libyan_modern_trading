@@ -48,7 +48,8 @@
   "lmt-cashbox-admin",
   "lmt-supervisor-draw-approver",
   "LMT Scan Agent",
-  "lmt-purchase-price"
+  "lmt-purchase-price",
+  "lmt-bank-po-match"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -420,7 +421,8 @@
   "lmt_split_so_approve_validate_qty_v1",
   "lmt_scan_api_v1",
   "lmt_split_sales_valid_stock_v1",
-  "lmt_createbatch_api_v1"
+  "lmt_createbatch_api_v1",
+  "lmt_bankpo_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -685,6 +687,7 @@
   "المسح-الضوئي",
   "مساعدة-—-المسح-الضوئي",
   "مساعدة-—-طلب-مبيعات-جديد",
-  "[audit]-create-batch"
+  "[audit]-create-batch",
+  "مطابقة-المصرف-مع-أوامر-الشراء"
  ]
 }
