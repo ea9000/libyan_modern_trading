@@ -899,8 +899,31 @@
   "doctype": "Role",
   "home_page": null,
   "is_custom": 0,
-  "lmt_pages": [],
-  "modified": "2026-12-12 00:31:12.761370",
+  "lmt_pages": [
+   {
+    "auto": 1,
+    "last_scan": "2026-12-12 21:35:35.088575",
+    "page_route": "bank-po-match",
+    "parent": "lmt-bank-po-match",
+    "parentfield": "lmt_pages",
+    "parenttype": "Role",
+    "ptype": "",
+    "reason": "tile",
+    "source": "tile"
+   },
+   {
+    "auto": 1,
+    "last_scan": "2026-12-12 21:35:35.088575",
+    "page_route": "bank-po-match",
+    "parent": "lmt-bank-po-match",
+    "parentfield": "lmt_pages",
+    "parenttype": "Role",
+    "ptype": "",
+    "reason": "feature",
+    "source": "lmt_bankpo_v1"
+   }
+  ],
+  "modified": "2026-12-12 21:35:35.102157",
   "name": "lmt-bank-po-match",
   "restrict_to_domain": null,
   "role_name": "lmt-bank-po-match",
