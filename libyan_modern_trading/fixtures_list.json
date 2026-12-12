@@ -422,7 +422,8 @@
   "lmt_scan_api_v1",
   "lmt_split_sales_valid_stock_v1",
   "lmt_createbatch_api_v1",
-  "lmt_bankpo_v1"
+  "lmt_bankpo_v1",
+  "lmt_bankpo_v2"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
