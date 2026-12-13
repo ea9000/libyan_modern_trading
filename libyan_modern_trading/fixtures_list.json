@@ -49,7 +49,8 @@
   "lmt-supervisor-draw-approver",
   "LMT Scan Agent",
   "lmt-purchase-price",
-  "lmt-bank-po-match"
+  "lmt-bank-po-match",
+  "lmt-bank-overview"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -423,7 +424,8 @@
   "lmt_split_sales_valid_stock_v1",
   "lmt_createbatch_api_v1",
   "lmt_bankpo_v1",
-  "lmt_bankpo_v2"
+  "lmt_bankpo_v2",
+  "lmt_bankov_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -690,6 +692,8 @@
   "مساعدة-—-طلب-مبيعات-جديد",
   "[audit]-create-batch",
   "مطابقة-المصرف-مع-أوامر-الشراء",
-  "مساعدة-—-مطابقة-المصرف-مع-أوامر-الشراء"
+  "مساعدة-—-مطابقة-المصرف-مع-أوامر-الشراء",
+  "حسابات-المصرف",
+  "مساعدة-—-حسابات-المصرف"
  ]
 }
