@@ -9034,7 +9034,7 @@
   "doctype_event": "Before Insert",
   "enable_rate_limit": 0,
   "event_frequency": "All",
-  "modified": "2026-12-13 20:17:28.621884",
+  "modified": "2026-12-13 21:07:58.545124",
   "module": null,
   "name": "lmt_bankov_v1",
   "rate_limit_count": 5,
