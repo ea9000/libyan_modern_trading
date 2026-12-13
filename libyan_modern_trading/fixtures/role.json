@@ -396,7 +396,7 @@
   "lmt_pages": [
    {
     "auto": 1,
-    "last_scan": "2026-11-26 23:50:41.345227",
+    "last_scan": "2026-12-13 09:28:02.059233",
     "page_route": "receipt-no-fix",
     "parent": "receipt-book-admin",
     "parentfield": "lmt_pages",
@@ -407,7 +407,7 @@
    },
    {
     "auto": 1,
-    "last_scan": "2026-11-26 23:50:41.345227",
+    "last_scan": "2026-12-13 09:28:02.059233",
     "page_route": "receipt-no-fix",
     "parent": "receipt-book-admin",
     "parentfield": "lmt_pages",
@@ -418,7 +418,7 @@
    },
    {
     "auto": 1,
-    "last_scan": "2026-11-26 23:50:41.345227",
+    "last_scan": "2026-12-13 09:28:02.059233",
     "page_route": "receipt-no-fix",
     "parent": "receipt-book-admin",
     "parentfield": "lmt_pages",
@@ -428,7 +428,7 @@
     "source": "lmt_rnf_save_v1"
    }
   ],
-  "modified": "2026-11-26 23:50:41.408791",
+  "modified": "2026-12-13 09:28:02.072454",
   "name": "receipt-book-admin",
   "restrict_to_domain": null,
   "role_name": "receipt-book-admin",
@@ -857,8 +857,20 @@
   "doctype": "Role",
   "home_page": null,
   "is_custom": 0,
-  "lmt_pages": [],
-  "modified": "2026-11-28 21:16:34.557486",
+  "lmt_pages": [
+   {
+    "auto": 1,
+    "last_scan": "2026-12-13 09:27:47.419336",
+    "page_route": "supervisor-draw",
+    "parent": "lmt-supervisor-draw-approver",
+    "parentfield": "lmt_pages",
+    "parenttype": "Role",
+    "ptype": "",
+    "reason": "tile",
+    "source": "tile"
+   }
+  ],
+  "modified": "2026-12-13 09:27:47.435826",
   "name": "lmt-supervisor-draw-approver",
   "restrict_to_domain": null,
   "role_name": "lmt-supervisor-draw-approver",
