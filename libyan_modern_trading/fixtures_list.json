@@ -426,7 +426,8 @@
   "lmt_bankpo_v1",
   "lmt_bankpo_v2",
   "lmt_bankov_v1",
-  "lmt_zakat_v1"
+  "lmt_zakat_v1",
+  "lmt_user_mgmt_block_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
