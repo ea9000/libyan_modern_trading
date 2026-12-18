@@ -562,7 +562,7 @@
    },
    {
     "auto": 1,
-    "last_scan": "2026-11-24 16:10:19.889282",
+    "last_scan": "2026-12-18 17:42:04.452946",
     "page_route": "lmt-driver-delivery",
     "parent": "lmt-audit-tester",
     "parentfield": "lmt_pages",
@@ -572,7 +572,7 @@
     "source": "tile"
    }
   ],
-  "modified": "2026-11-24 16:10:19.974757",
+  "modified": "2026-12-18 17:42:04.517245",
   "name": "lmt-audit-tester",
   "restrict_to_domain": null,
   "role_name": "lmt-audit-tester",
@@ -588,7 +588,7 @@
   "lmt_pages": [
    {
     "auto": 1,
-    "last_scan": "2026-11-24 16:10:19.889282",
+    "last_scan": "2026-12-18 17:42:04.452946",
     "page_route": "lmt-driver-delivery",
     "parent": "lmt-driver",
     "parentfield": "lmt_pages",
@@ -596,17 +596,6 @@
     "ptype": "",
     "reason": "feature",
     "source": "lmt_drv_mgr_v1"
-   },
-   {
-    "auto": 1,
-    "last_scan": "2026-11-24 16:10:19.889282",
-    "page_route": "lmt-driver-delivery",
-    "parent": "lmt-driver",
-    "parentfield": "lmt_pages",
-    "parenttype": "Role",
-    "ptype": "read,write",
-    "reason": "docperm",
-    "source": "LMT Delivery Stop (DocPerm)"
    },
    {
     "auto": 1,
@@ -618,9 +607,20 @@
     "ptype": "read",
     "reason": "docperm",
     "source": "Account (Custom DocPerm)"
+   },
+   {
+    "auto": 1,
+    "last_scan": "2026-12-18 17:42:04.452946",
+    "page_route": "lmt-driver-delivery",
+    "parent": "lmt-driver",
+    "parentfield": "lmt_pages",
+    "parenttype": "Role",
+    "ptype": "read,write",
+    "reason": "docperm",
+    "source": "LMT Delivery Stop (DocPerm)"
    }
   ],
-  "modified": "2026-11-27 23:23:44.171605",
+  "modified": "2026-12-18 17:42:04.561413",
   "name": "lmt-driver",
   "restrict_to_domain": null,
   "role_name": "lmt-driver",
