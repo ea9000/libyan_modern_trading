@@ -52,7 +52,9 @@
   "lmt-bank-po-match",
   "lmt-bank-overview",
   "lmt-eval-admin",
-  "lmt-eval-supervisor"
+  "lmt-eval-supervisor",
+  "lmt-eval-viewer-all",
+  "lmt-eval-viewer"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -433,7 +435,8 @@
   "lmt_agenteval_save_v1",
   "lmt_agenteval_settings_v1",
   "lmt_agenteval_list_v1",
-  "lmt_agenteval_compute_v1"
+  "lmt_agenteval_compute_v1",
+  "lmt_agenteval_trend_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
