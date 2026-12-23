@@ -56,7 +56,8 @@
   "lmt-eval-viewer-all",
   "lmt-eval-viewer",
   "lmt-board-user",
-  "lmt-board-admin"
+  "lmt-board-admin",
+  "lmt-order-board"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -441,7 +442,8 @@
   "lmt_agenteval_trend_v1",
   "lmt_treenotes_mail_v1",
   "lmt_board_api_v1",
-  "lmt_board_file_v1"
+  "lmt_board_file_v1",
+  "lmt_order_board_api_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -718,6 +720,8 @@
   "تقييم-المندوبين-الشهري",
   "مساعدة-—-تقييم-المندوبين-الشهري",
   "اللوحات",
-  "مساعدة-—-اللوحات"
+  "مساعدة-—-اللوحات",
+  "لوحة-الطلبات",
+  "مساعدة-—-لوحة-الطلبات"
  ]
 }
