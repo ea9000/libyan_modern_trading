@@ -436,7 +436,8 @@
   "lmt_agenteval_settings_v1",
   "lmt_agenteval_list_v1",
   "lmt_agenteval_compute_v1",
-  "lmt_agenteval_trend_v1"
+  "lmt_agenteval_trend_v1",
+  "lmt_treenotes_mail_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
