@@ -54,7 +54,9 @@
   "lmt-eval-admin",
   "lmt-eval-supervisor",
   "lmt-eval-viewer-all",
-  "lmt-eval-viewer"
+  "lmt-eval-viewer",
+  "lmt-board-user",
+  "lmt-board-admin"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -437,7 +439,9 @@
   "lmt_agenteval_list_v1",
   "lmt_agenteval_compute_v1",
   "lmt_agenteval_trend_v1",
-  "lmt_treenotes_mail_v1"
+  "lmt_treenotes_mail_v1",
+  "lmt_board_api_v1",
+  "lmt_board_file_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -712,6 +716,8 @@
   "الزكاة",
   "مساعدة-—-الزكاة",
   "تقييم-المندوبين-الشهري",
-  "مساعدة-—-تقييم-المندوبين-الشهري"
+  "مساعدة-—-تقييم-المندوبين-الشهري",
+  "اللوحات",
+  "مساعدة-—-اللوحات"
  ]
 }
