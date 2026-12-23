@@ -524,7 +524,9 @@
   "01_Create Delivery note_v2",
   "lmt_debt_commission_bonus_v1",
   "01_Create Delivery note_v3",
-  "check_item_quantity_1_v2"
+  "check_item_quantity_1_v2",
+  "lmt_ship_totals_delete_v1",
+  "lmt_ship_totals_save_v1"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
