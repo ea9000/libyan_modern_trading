@@ -450,7 +450,8 @@
   "lmt_debt_board_api_v1",
   "lmt_profit_loss_api_v1",
   "lmt_profit_loss_emp_v1",
-  "lmt_profit_loss_own_v1"
+  "lmt_profit_loss_own_v1",
+  "lmt_mobilehome_fav_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
