@@ -57,7 +57,8 @@
   "lmt-eval-viewer",
   "lmt-board-user",
   "lmt-board-admin",
-  "lmt-order-board"
+  "lmt-order-board",
+  "lmt-debt-board"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -443,7 +444,8 @@
   "lmt_treenotes_mail_v1",
   "lmt_board_api_v1",
   "lmt_board_file_v1",
-  "lmt_order_board_api_v1"
+  "lmt_order_board_api_v1",
+  "lmt_debt_board_api_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -722,6 +724,8 @@
   "اللوحات",
   "مساعدة-—-اللوحات",
   "لوحة-الطلبات",
-  "مساعدة-—-لوحة-الطلبات"
+  "مساعدة-—-لوحة-الطلبات",
+  "لوحة-التحصيل",
+  "مساعدة-—-لوحة-التحصيل"
  ]
 }
