@@ -60,7 +60,8 @@
   "lmt-order-board",
   "lmt-debt-board",
   "lmt-profit-loss",
-  "lmt-stakeholder"
+  "lmt-stakeholder",
+  "lmt-activity-switch-admin"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -451,7 +452,8 @@
   "lmt_profit_loss_api_v1",
   "lmt_profit_loss_emp_v1",
   "lmt_profit_loss_own_v1",
-  "lmt_mobilehome_fav_v1"
+  "lmt_mobilehome_fav_v1",
+  "lmt_actswitch_api_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -541,7 +543,11 @@
   "01_Create Delivery note_v3",
   "check_item_quantity_1_v2",
   "lmt_ship_totals_delete_v1",
-  "lmt_ship_totals_save_v1"
+  "lmt_ship_totals_save_v1",
+  "lmt_actswitch_debt_guard_v1",
+  "lmt_actswitch_dn_guard_v1",
+  "lmt_actswitch_si_guard_v1",
+  "lmt_actswitch_so_guard_v1"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
@@ -734,6 +740,8 @@
   "لوحة-التحصيل",
   "مساعدة-—-لوحة-التحصيل",
   "قائمة-الأرباح-والخسائر",
-  "مساعدة-—-قائمة-الأرباح-والخسائر"
+  "مساعدة-—-قائمة-الأرباح-والخسائر",
+  "إيقاف-وتشغيل-الأنشطة",
+  "مساعدة-—-إيقاف-وتشغيل-الأنشطة"
  ]
 }
