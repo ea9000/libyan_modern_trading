@@ -58,7 +58,8 @@
   "lmt-board-user",
   "lmt-board-admin",
   "lmt-order-board",
-  "lmt-debt-board"
+  "lmt-debt-board",
+  "lmt-profit-loss"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -445,7 +446,9 @@
   "lmt_board_api_v1",
   "lmt_board_file_v1",
   "lmt_order_board_api_v1",
-  "lmt_debt_board_api_v1"
+  "lmt_debt_board_api_v1",
+  "lmt_profit_loss_api_v1",
+  "lmt_profit_loss_emp_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -726,6 +729,8 @@
   "لوحة-الطلبات",
   "مساعدة-—-لوحة-الطلبات",
   "لوحة-التحصيل",
-  "مساعدة-—-لوحة-التحصيل"
+  "مساعدة-—-لوحة-التحصيل",
+  "قائمة-الأرباح-والخسائر",
+  "مساعدة-—-قائمة-الأرباح-والخسائر"
  ]
 }
