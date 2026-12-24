@@ -59,7 +59,8 @@
   "lmt-board-admin",
   "lmt-order-board",
   "lmt-debt-board",
-  "lmt-profit-loss"
+  "lmt-profit-loss",
+  "lmt-stakeholder"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -448,7 +449,8 @@
   "lmt_order_board_api_v1",
   "lmt_debt_board_api_v1",
   "lmt_profit_loss_api_v1",
-  "lmt_profit_loss_emp_v1"
+  "lmt_profit_loss_emp_v1",
+  "lmt_profit_loss_own_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
