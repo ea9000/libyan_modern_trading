@@ -454,7 +454,10 @@
   "lmt_profit_loss_own_v1",
   "lmt_mobilehome_fav_v1",
   "lmt_actswitch_api_v1",
-  "lmt_actswitch_status_v1"
+  "lmt_actswitch_status_v1",
+  "lmt_srpick_api_v1",
+  "lmt_srphoto_api_v1",
+  "lmt_srpick_legacy_save_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -548,7 +551,8 @@
   "lmt_actswitch_debt_guard_v1",
   "lmt_actswitch_dn_guard_v1",
   "lmt_actswitch_si_guard_v1",
-  "lmt_actswitch_so_guard_v1"
+  "lmt_actswitch_so_guard_v1",
+  "lmt_srpick_si_guard_v1"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
@@ -743,6 +747,7 @@
   "قائمة-الأرباح-والخسائر",
   "مساعدة-—-قائمة-الأرباح-والخسائر",
   "إيقاف-وتشغيل-الأنشطة",
-  "مساعدة-—-إيقاف-وتشغيل-الأنشطة"
+  "مساعدة-—-إيقاف-وتشغيل-الأنشطة",
+  "مساعدة-—-المرتجعات"
  ]
 }
