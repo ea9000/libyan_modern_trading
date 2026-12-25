@@ -61,7 +61,10 @@
   "lmt-debt-board",
   "lmt-profit-loss",
   "lmt-stakeholder",
-  "lmt-activity-switch-admin"
+  "lmt-activity-switch-admin",
+  "lmt-rtv-approve-own",
+  "lmt_rtv_approver_admin",
+  "lmt_rtv_approver_supervisor"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -457,7 +460,10 @@
   "lmt_actswitch_status_v1",
   "lmt_srpick_api_v1",
   "lmt_srphoto_api_v1",
-  "lmt_srpick_legacy_save_v1"
+  "lmt_srpick_legacy_save_v1",
+  "lmt_rtvapp_preview_v1",
+  "lmt_create_return_dn_v4",
+  "lmt_rtvrecv_api_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -552,7 +558,8 @@
   "lmt_actswitch_dn_guard_v1",
   "lmt_actswitch_si_guard_v1",
   "lmt_actswitch_so_guard_v1",
-  "lmt_srpick_si_guard_v1"
+  "lmt_srpick_si_guard_v1",
+  "lmt_rtvrecv_si_guard_v1"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
@@ -748,6 +755,9 @@
   "مساعدة-—-قائمة-الأرباح-والخسائر",
   "إيقاف-وتشغيل-الأنشطة",
   "مساعدة-—-إيقاف-وتشغيل-الأنشطة",
-  "مساعدة-—-المرتجعات"
+  "مساعدة-—-المرتجعات",
+  "استلام-المرتجعات",
+  "مساعدة-—-استلام-المرتجعات",
+  "مساعدة-—-اعتماد-المرتجعات-والاستلام"
  ]
 }
