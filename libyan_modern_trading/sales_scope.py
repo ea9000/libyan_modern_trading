@@ -2,6 +2,9 @@
 # Mirrors the Permission Query Server Scripts lmt_scope_*_v1 for single-document reads.
 # System Manager / lmt_so_read_all -> allow; Sales User -> owner must be self or a subordinate;
 # everyone else -> untouched (return None = let Frappe decide).
+# 2026-11-03: warehouse branch - Warehouse Manager -> allow; Warehouse User -> allow when
+# doc.set_warehouse is in the user's Warehouse User Permissions (clerks who also hold Sales User
+# were agent-scoped and got 403 on download_pdf of other agents' orders).
 import frappe
 
 SCOPED_PTYPES = ("read", "print", "email", "export", "report", "share")
@@ -9,6 +12,14 @@ SCOPED_PTYPES = ("read", "print", "email", "export", "report", "share")
 
 def _subordinates(user):
     return frappe.get_all("User", filters={"lmt_supervisor_user": user, "enabled": 1}, pluck="name")
+
+
+def _user_warehouses(user):
+    return frappe.get_all(
+        "User Permission",
+        filters={"user": user, "allow": "Warehouse"},
+        pluck="for_value",
+    )
 
 
 def has_permission(doc, ptype=None, user=None):
@@ -20,6 +31,12 @@ def has_permission(doc, ptype=None, user=None):
     roles = set(frappe.get_roles(user))
     if "System Manager" in roles or "lmt_so_read_all" in roles:
         return None
+    if "Warehouse Manager" in roles:
+        return None
+    if "Warehouse User" in roles:
+        wh = getattr(doc, "set_warehouse", None) or ""
+        if wh and wh in _user_warehouses(user):
+            return None
     if "Sales User" not in roles:
         return None
     allowed = [user] + _subordinates(user)
