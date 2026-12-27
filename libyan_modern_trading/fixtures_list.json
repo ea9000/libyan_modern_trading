@@ -65,7 +65,8 @@
   "lmt-rtv-approve-own",
   "lmt_rtv_approver_admin",
   "lmt_rtv_approver_supervisor",
-  "lmt-server-map"
+  "lmt-server-map",
+  "lmt-debt-board-approve"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
@@ -465,7 +466,10 @@
   "lmt_rtvapp_preview_v1",
   "lmt_create_return_dn_v4",
   "lmt_rtvrecv_api_v1",
-  "lmt_srvmap_get_v1"
+  "lmt_srvmap_get_v1",
+  "lmt_debt_board_access_v1",
+  "lmt_debt_board_delete_v1",
+  "lmt_debt_board_verify_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
