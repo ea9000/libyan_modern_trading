@@ -469,7 +469,14 @@
   "lmt_srvmap_get_v1",
   "lmt_debt_board_access_v1",
   "lmt_debt_board_delete_v1",
-  "lmt_debt_board_verify_v1"
+  "lmt_debt_board_verify_v1",
+  "lmt_mdf1_ref_dup_v3",
+  "lmt_mdf1_candelete_v3",
+  "lmt_mdf1_cash_temp_v3",
+  "lmt_mdf1_bank_no_v3",
+  "lmt_mdf1_receipt_status_v3",
+  "lmt_mdf1_agent_stmt_v3",
+  "lmt_mdf1_chq_dup_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
@@ -767,6 +774,7 @@
   "مساعدة-—-اعتماد-المرتجعات-والاستلام",
   "خريطة-السيرفرات",
   "مساعدة-—-خريطة-السيرفرات",
-  "lebda-diver"
+  "lebda-diver",
+  "[audit]-mobile-debt-form-1-v3"
  ]
 }
