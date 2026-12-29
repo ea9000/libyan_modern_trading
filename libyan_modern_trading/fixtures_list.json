@@ -477,7 +477,8 @@
   "lmt_mdf1_receipt_status_v3",
   "lmt_mdf1_agent_stmt_v3",
   "lmt_mdf1_chq_dup_v1",
-  "lmt_invstat_count_v1"
+  "lmt_invstat_count_v1",
+  "lmt_rnf_confirm_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
