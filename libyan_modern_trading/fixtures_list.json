@@ -575,7 +575,9 @@
   "lmt_actswitch_so_guard_v1",
   "lmt_srpick_si_guard_v1",
   "lmt_rtvrecv_si_guard_v1",
-  "lmt_treenotes_hr_folders_v1"
+  "lmt_treenotes_hr_folders_v1",
+  "lmt_treenotes_access_delete_v1",
+  "lmt_treenotes_access_save_v1"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
@@ -603,7 +605,10 @@
   "lmt_helpdesk_alert_sender",
   "lmt_alert_cron_v1",
   "lmt_treenotes_mail_ingest_v1",
-  "lmt_udg_auto_recalc_v1"
+  "lmt_udg_auto_recalc_v1",
+  "lmt_treenotes_access_v1",
+  "lmt_treenotes_hr_payroll_v1",
+  "lmt_treenotes_hr_payslip_pdf_v1"
  ],
  "webpages": [
   "address-assistant-page",
