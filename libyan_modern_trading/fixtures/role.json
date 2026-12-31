@@ -263,7 +263,7 @@
   "lmt_pages": [
    {
     "auto": 1,
-    "last_scan": "2026-11-24 16:45:43.198376",
+    "last_scan": "2026-12-31 10:02:06.909112",
     "page_route": "tree-notes",
     "parent": "LMT Note User",
     "parentfield": "lmt_pages",
@@ -274,7 +274,7 @@
    },
    {
     "auto": 1,
-    "last_scan": "2026-11-24 16:45:43.198376",
+    "last_scan": "2026-12-31 10:02:06.909112",
     "page_route": "tree-notes",
     "parent": "LMT Note User",
     "parentfield": "lmt_pages",
@@ -284,7 +284,7 @@
     "source": "LMT Note (DocPerm)"
    }
   ],
-  "modified": "2026-11-24 16:45:43.208093",
+  "modified": "2026-12-31 10:02:06.920404",
   "name": "LMT Note User",
   "restrict_to_domain": null,
   "role_name": "LMT Note User",

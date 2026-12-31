@@ -574,7 +574,8 @@
   "lmt_actswitch_si_guard_v1",
   "lmt_actswitch_so_guard_v1",
   "lmt_srpick_si_guard_v1",
-  "lmt_rtvrecv_si_guard_v1"
+  "lmt_rtvrecv_si_guard_v1",
+  "lmt_treenotes_hr_folders_v1"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
