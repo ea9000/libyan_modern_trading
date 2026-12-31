@@ -480,7 +480,11 @@
   "lmt_mdf1_agent_stmt_v3",
   "lmt_mdf1_chq_dup_v1",
   "lmt_invstat_count_v1",
-  "lmt_rnf_confirm_v1"
+  "lmt_rnf_confirm_v1",
+  "lmt_profitloss1_filters_v1",
+  "lmt_balancesheet1_filters_v1",
+  "lmt_glreport1_filters_v1",
+  "lmt_custstmt1_filters_v1"
  ],
  "scripts_doctype_event": [
   "01_Create Delivery note",
