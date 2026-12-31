@@ -66,7 +66,9 @@
   "lmt_rtv_approver_admin",
   "lmt_rtv_approver_supervisor",
   "lmt-server-map",
-  "lmt-debt-board-approve"
+  "lmt-debt-board-approve",
+  "lmt-notes-admin",
+  "lmt-salary-admin"
  ],
  "scripts_api": [
   "04_mark_printed_flags",
