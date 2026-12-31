@@ -583,7 +583,8 @@
   "lmt_rtvrecv_si_guard_v1",
   "lmt_treenotes_hr_folders_v1",
   "lmt_treenotes_access_delete_v1",
-  "lmt_treenotes_access_save_v1"
+  "lmt_treenotes_access_save_v1",
+  "lmt_file_so_dn_share_v1"
  ],
  "scripts_indirect": [
   "edx_get_flagged_records_22",
